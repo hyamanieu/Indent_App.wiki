@@ -1,7 +1,7 @@
 # How-to
 This is a walk through for setting up and using the application. If you want to review the code or contribute, you can find it on github
 
-# Install
+## Install
 
 First download the Matlab app installer from github: 
  Image Indent_App.mlappinstall
@@ -13,8 +13,8 @@ Image
 head to your download folder and select the Indent_App.mlappinstall file. The application is now included in the list of Matlab Apps and you can open it by clicking the logo. 
  Image
 
-Use
-Load measurement data
+## Use
+### Load measurement data
 The first thing you need to do is export the files from Nanosuite. Please export to *.csv: while the application can read excel files, it is much quicker to load *.csv files. Besides you won't depend on a Microsoft Excel license. Make sure each batch has its own folder a *.csv files tend to have the same names for a single batch of tests: Results.csv, Inputs Editable Post Test.csv, Test 001.csv, etc.
 
 Then you need to turn your csv or xls file into a structure that Matlab can read. With the Indent App
@@ -26,7 +26,7 @@ The application creates a structure containing all the data. This structure is l
 After loading the data into your application, it should approximatively look like that (depending on your OS): 
  Screenshot of the Indent App after loading a Matlab Structure.
 
-Visualize your data
+### Visualize your data
 The data of one or several tests can be plotted by selecting them on the left (hold CTRL to select several tests), selecting the measurements for the X and Y axes and then clicking on PLOT. 
 If you have a grid of data, you can plot a map of their elastic modulus by pressing MAP INDENT. You can interact with this map to select the tests and plot them. The selection in the test list on the left will update accordingly. 
 The Map can be modified:
